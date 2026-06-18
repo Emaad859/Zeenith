@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Question for Zeenith ❤️</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdf6f0;
+      text-align: center;
+      padding: 100px;
+    }
+    h1 {
+      color: #e75480;
+    }
+    a, button {
+      font-size: 1.2rem;
+      padding: 10px 20px;
+      margin: 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    #yesBtn {
+      background: #ff6f91;
+      color: white;
+      display: inline-block;
+      animation: pulse 2s infinite;
+    }
+    #yesBtn:hover {
+      animation: bounce 0.6s;
+      background: #ff85a2;
+    }
+    #noBtn {
+      background: #666;
+      color: white;
+    }
+
+    /* Glow pulse animation */
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0px #ff6f91; }
+      50% { box-shadow: 0 0 20px #ff6f91; }
+      100% { box-shadow: 0 0 0px #ff6f91; }
+    }
+
+    /* Bounce animation */
+    @keyframes bounce {
+      0%   { transform: translateY(0); }
+      30%  { transform: translateY(-10px); }
+      60%  { transform: translateY(5px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Do you love me, Zeenith? 🐇❤️</h1>
+  
+  <!-- Yes button links directly to yes.html -->
+  <a id="yesBtn" href="yes.html">Yes</a>
+  <button id="noBtn">No</button>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    let yesSize = 1.2; // starting font size in rem
+
+    noBtn.addEventListener("click", () => {
+      yesSize += 0.5; // increase size each time
+      yesBtn.style.fontSize = yesSize + "rem";
+      yesBtn.style.padding = (10 + yesSize * 5) + "px " + (20 + yesSize * 5) + "px";
+    });
+  </script>
+</body>
+</html>
